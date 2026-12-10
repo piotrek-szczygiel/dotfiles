@@ -11,6 +11,12 @@ sudo pacman -S fish git yadm eza zoxide fd ripgrep neovim ghostty
 paru -S maplemono-nf
 ```
 
+**Linux (Debian, server)**
+
+```sh
+sudo apt install fish git yadm zoxide fd-find ripgrep neovim
+```
+
 **macOS**
 
 ```sh
@@ -44,8 +50,15 @@ yadm clone git@github.com:piotrek-szczygiel/dotfiles
 ## 4. AI agents
 
 ```sh
-curl -fsSL https://opencode.ai/v2/install | bash
 curl -fsSL https://claude.ai/install.sh | bash
+curl -fsSL https://opencode.ai/v2/install | bash   # desktop + work Mac only
+```
+
+Claude settings: `~/.claude/settings.json##default` (bypass) and `##os.Darwin` (auto, the work Mac;
+the org blocks bypass). Company profile on the Linux desktop (`CLAUDE_CONFIG_DIR=~/.claude-grape`):
+
+```sh
+ln -sfn '../.claude/settings.json##os.Darwin' ~/.claude-grape/settings.json
 ```
 
 ## Per-machine overrides
