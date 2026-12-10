@@ -10,11 +10,9 @@
     "title": { "model": "github-copilot/claude-haiku-5.5" }
   },
 
-  "experimental": {
-    // Only the GitHub Copilot provider is usable
-    "policies": [
-      { "action": "provider.use", "resource": "*", "effect": "deny" },
-      { "action": "provider.use", "resource": "github-copilot", "effect": "allow" }
-    ]
-  }
+  // Only the GitHub Copilot provider is usable
+  "policies": [
+    { "action": "provider.use", "resource": "*", "effect": "deny" },
+    { "action": "provider.use", "resource": "github-copilot", "effect": "allow" }
+  ]
 }
