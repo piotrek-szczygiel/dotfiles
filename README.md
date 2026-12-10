@@ -46,7 +46,6 @@ yadm clone git@github.com:piotrek-szczygiel/dotfiles
 ```sh
 curl -fsSL https://opencode.ai/v2/install | bash
 curl -fsSL https://claude.ai/install.sh | bash
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```
 
 ## Per-machine overrides

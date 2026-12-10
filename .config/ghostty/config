@@ -8,5 +8,8 @@ window-height = 40
 confirm-close-surface = false
 mouse-scroll-multiplier = discrete:1
 
+# io_uring marks idle waits as iowait -> false "overloaded" in T3 (PSI io). Linux-only option.
+async-backend = epoll
+
 # Per-machine overrides, not tracked by yadm.
 config-file = ?local
