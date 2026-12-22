@@ -64,12 +64,6 @@ Optional (`opencode` on desktop / work Mac):
 curl -fsSL https://opencode.ai/v2/install | bash
 ```
 
-Company Claude profile on Linux desktop (`CLAUDE_CONFIG_DIR=~/.claude-grape`):
-
-```sh
-ln -sfn '../.claude/settings.json' ~/.claude-grape/settings.json
-```
-
 ## 5. Per-machine overrides
 
 - Ghostty: `~/.config/ghostty/local`
